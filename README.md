@@ -1,3 +1,11 @@
+# RAG-ассистент для обучения веб-разработке
+
+**Описание:** ИИ-ассистент с поиском по документации MDN, проверкой достоверности ответов (faithfulness) и ограничениями.
+
+**Стек:** Python, RAG, LLM, Colab
+
+---
+
 # web-ai-assistant
 
 [![CI](https://github.com/IrinaZeroDev/web-ai-assistant-mvp/actions/workflows/ci.yml/badge.svg)](https://github.com/IrinaZeroDev/web-ai-assistant-mvp/actions/workflows/ci.yml)
